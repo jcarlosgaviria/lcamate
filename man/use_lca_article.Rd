@@ -4,10 +4,10 @@
 \alias{use_lca_article}
 \title{Create a manuscript skeleton for an LCA article}
 \usage{
-use_lca_article(path = "lca-article.Rmd", overwrite = FALSE)
+use_lca_article(path, overwrite = FALSE)
 }
 \arguments{
-\item{path}{File to create (default \code{"lca-article.Rmd"} in the working directory).}
+\item{path}{File to create. There is no default, so nothing is written to the working directory unless you choose a path.}
 
 \item{overwrite}{Overwrite an existing file?}
 }

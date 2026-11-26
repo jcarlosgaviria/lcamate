@@ -1,3 +1,9 @@
+# lcamate 0.1.1
+
+* Resubmission after the CRAN review. The title no longer ends in "in R".
+* `use_lca_article()` no longer has a default `path`: the file is written only where the user says (before, it wrote `lca-article.Rmd` in the working directory by default).
+* The `Description` field now cites references for the matrix method, Monte Carlo uncertainty, the pedigree matrix and 'Brightway'.
+
 # lcamate 0.1.0
 
 * First release intended for CRAN. It collects the development versions 0.0.0.9028 to 0.0.0.9031 listed below; the code is the same as in 0.0.0.9031.

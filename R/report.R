@@ -187,14 +187,14 @@ lca_report <- function(m, demand, methods = names(m$C), n = 1000, seed = 1,
 #' reproducible chunks that call `lcamate`. It is a starting point to be
 #' rewritten by the author, not a finished text.
 #'
-#' @param path File to create (default `"lca-article.Rmd"` in the working directory).
+#' @param path File to create. There is no default, so nothing is written to the working directory unless you choose a path.
 #' @param overwrite Overwrite an existing file?
 #' @return The path, invisibly.
 #' @examples
 #' f <- use_lca_article(tempfile(fileext = ".Rmd"))
 #' file.exists(f)
 #' @export
-use_lca_article <- function(path = "lca-article.Rmd", overwrite = FALSE) {
+use_lca_article <- function(path, overwrite = FALSE) {
   tpl <- system.file("templates", "lca-article.Rmd", package = "lcamate")
   if (!nzchar(tpl)) stop("article template not found", call. = FALSE)
   if (file.exists(path) && !overwrite)

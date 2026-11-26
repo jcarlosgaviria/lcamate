@@ -4,9 +4,9 @@
 \name{lcamate-package}
 \alias{lcamate}
 \alias{lcamate-package}
-\title{lcamate: Matrix-Based Life Cycle Assessment in R}
+\title{lcamate: Matrix-Based Life Cycle Assessment}
 \description{
-Computes life cycle assessment (LCA) results with the matrix method of ISO 14044: technosphere and biosphere matrices are built from a table of exchanges, the supply vector is obtained by solving a sparse linear system, and inventories, impact scores and process contributions follow from it. Monte Carlo simulation with lognormal uncertainty is included. Results are checked against 'Brightway' and 'openLCA' on test data. 'LCA' here means life cycle assessment, not latent class analysis.
+Computes life cycle assessment (LCA) results with the matrix method (Heijungs and Suh (2002) \doi{10.1007/978-94-015-9900-9}): technosphere and biosphere matrices are built from a table of exchanges, the supply vector is obtained by solving a sparse linear system, and inventories, impact scores and process contributions follow from it. Monte Carlo simulation with lognormal uncertainty is included (Heijungs and Lenzen (2014) \doi{10.1007/s11367-014-0751-0}; Heijungs (2020) \doi{10.1007/s11367-019-01698-4}), and data quality can be documented with a pedigree matrix (Weidema and Wesnaes (1996) \doi{10.1016/S0959-6526(96)00043-1}). Results are checked against 'Brightway' (Mutel (2017) \doi{10.21105/joss.00236}) and 'openLCA' on test data. 'LCA' here means life cycle assessment, not latent class analysis.
 }
 \seealso{
 Useful links:
