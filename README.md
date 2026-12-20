@@ -1,8 +1,9 @@
-# lcamate: Matrix-Based Life Cycle Assessment in R
+# lcamate: Matrix-Based Life Cycle Assessment
 
 [![R-CMD-check](https://github.com/jcarlosgaviria/lcamate/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/jcarlosgaviria/lcamate/actions/workflows/R-CMD-check.yaml)
+[![CRAN status](https://www.r-pkg.org/badges/version/lcamate)](https://CRAN.R-project.org/package=lcamate)
 
-`lcamate` computes life cycle assessment (LCA) results with the matrix method of ISO 14044, in R. The name reads as *LCA* + *mate*: a companion for the whole analysis, from checking the input data to reporting.
+`lcamate` computes life cycle assessment (LCA) results with the matrix method, in R. The name reads as *LCA* + *mate*: a companion for the whole analysis, from checking the input data to reporting.
 
 > **About the name.** In this package, *LCA* means **life cycle assessment**. It is not related to *latent class
 > analysis*, which is also abbreviated LCA in R. (Until version 0.0.0.9027 the package was called `lcar`.)
@@ -23,13 +24,20 @@ what was compared, with which tolerance and what was **not** checked.
 
 ## Status
 
-Version `0.1.0`. It is being prepared for CRAN and is not on CRAN yet. Install from GitHub:
+Version `0.1.1`, available on CRAN:
+
+```r
+install.packages("lcamate")
+```
+
+The development version can be installed from GitHub:
 
 ```r
 # install.packages("pak")
 pak::pak("jcarlosgaviria/lcamate")
-# or: remotes::install_github("jcarlosgaviria/lcamate", build_vignettes = TRUE)
 ```
+
+To get started, see the vignettes: `vignette(package = "lcamate")`.
 
 Please report problems and ask questions in the [issues](https://github.com/jcarlosgaviria/lcamate/issues);
 see `CONTRIBUTING.md`.

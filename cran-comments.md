@@ -9,7 +9,7 @@ This is a resubmission of `lcamate` (version 0.1.1). In response to the review:
 ## Test environments
 
 * Local: Windows, R 4.5.3 (2026-03-11), `devtools::check()` on 0.1.1: 0 errors | 0 warnings | 1 note ("unable to verify current time", an environment note about checking the system clock; not related to the package).
-* GitHub Actions (release R): ubuntu-latest, windows-latest, macos-latest: `R CMD check` Status: OK.
+* GitHub Actions (release R), version 0.1.1 (commit b0955a3): ubuntu-latest, windows-latest, macos-latest: `R CMD check` passed.
 * win-builder: R-devel (2026-11-17 r90926): Status: 1 NOTE (see below).
 
 ## R CMD check results
